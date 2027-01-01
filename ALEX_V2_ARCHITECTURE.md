@@ -117,3 +117,35 @@ Model Development Components
 Development Principle
 
 Prioritize understanding, measurable progress and reproducible experiments over parameter count alone.
+
+10. Experimental Pretrained Model
+
+Model
+
+Qwen 0.5B
+
+Availability
+
+- Android: Installed.
+- Desktop: Installed.
+
+Purpose
+
+Qwen will serve as Alex's initial experimental model.
+
+Experiments
+
+1. Test local text generation.
+2. Measure response speed.
+3. Observe memory and resource consumption.
+4. Test offline operation.
+5. Compare Android and desktop performance.
+6. Study model integration and inference interfaces.
+
+Important Distinction
+
+Qwen is an external pretrained model used for experimentation.
+
+It is not Alex's original model and must not be presented as one.
+
+Alex's independently trained 0.5B–0.7B model remains the primary long-term objective.
