@@ -88,3 +88,32 @@ Each major technology must be evaluated for:
 Build and test one component at a time.
 
 Do not build the entire ecosystem before verifying that its foundational components work.
+
+9. Original AI Model Development
+
+Alex will develop an original language model targeting approximately 0.5B–0.7B parameters.
+
+Primary Objective
+
+Train an original model from scratch, using independently initialized weights and a deliberately designed architecture.
+
+Research and Experimentation
+
+Existing pretrained models may be studied, tested and fine-tuned for learning, benchmarking and comparison.
+
+They will not replace the long-term objective of developing Alex's own model.
+
+Model Development Components
+
+- Architecture research and design.
+- Tokenizer development.
+- Dataset collection, cleaning and preparation.
+- Pretraining pipeline.
+- Training and validation.
+- Model evaluation.
+- Inference optimization.
+- Android and desktop compatibility.
+
+Development Principle
+
+Prioritize understanding, measurable progress and reproducible experiments over parameter count alone.
